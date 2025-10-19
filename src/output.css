@@ -1,0 +1,10 @@
+/*! tailwindcss v4.1.14 | MIT License | https://tailwindcss.com */
+.visible {
+  visibility: visible;
+}
+.block {
+  display: block;
+}
+.underline {
+  text-decoration-line: underline;
+}
