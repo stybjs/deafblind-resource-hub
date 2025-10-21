@@ -5,21 +5,52 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link href="./src/output.css" rel="stylesheet">
+  <link href="./src/style.css" rel="stylesheet">
+  <script>
+    function toggleList() {
+        const myList = document.getElementById("myList");
+        if (myList.style.display === "none") {
+            myList.style.display = "block";
+        } else {
+            myList.style.display = "none";
+        }
+    }
+  </script>
 </head>
 <body>
-    <nav class="bg-blue-600 text-white p-4">
-  <div class="container mx-auto flex justify-between items-center">
-    <a href="#" class="text-xl font-bold">DeafBlind Hub</a>
-    <ul class="flex space-x-4">
-      <li><a href="#organizations" class="hover:underline focus:outline focus:outline-2 focus:outline-white">Organizations</a></li>
-      <li><a href="#programs" class="hover:underline focus:outline focus:outline-2 focus:outline-white">Programs</a></li>
-      <li><a href="#services" class="hover:underline focus:outline focus:outline-2 focus:outline-white">Services</a></li>
-    </ul>
+  <!-- <div id="title" class="container mx-auto flex justify-center items-center py-4">
+      <a href="" class="text-xl font-bold">DeafBlind Resource Hub</a>
+  </div> -->
+
+  <!-- <div id="accessibility-option" class="fixed top-4 right-4 z-50">
+      <button onclick="toggleList()" class="absolute">Accessibility Options</button>
+      <ul id="myList" style="display: none;">
+          <li>Item 1</li>
+          <li>Item 2</li>
+          <li>Item 3</li>
+      </ul>
+  </div> -->
+
+  <nav class="bg-orange-400 text-black p-4">
+  <div id="navbar">
+    <div class="container mx-auto flex justify-between items-center">
+      <a href="" class="text-xl font-bold">DeafBlind Resource Hub</a>
+      <ul class="flex space-x-4">
+        <!-- <li><a href="#organizations" class="hover:underline focus:outline focus:outline-2 focus:outline-white">Organizations</a></li>
+        <li><a href="#programs" class="hover:underline focus:outline focus:outline-2 focus:outline-white">Programs</a></li>
+        <li><a href="#services" class="hover:underline focus:outline focus:outline-2 focus:outline-white">Services</a></li> -->
+        <li><a href="#organizations">Organizations</a></li>
+        <li><a href="#programs">Programs</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><button onclick="toggleList()" class="absolute">Accessibility Options</button>
+      <ul id="myList" style="display: none;">
+          <li>Item 1</li>
+          <li>Item 2</li>
+          <li>Item 3</li>
+      </ul></li>
+      </ul>
+    </div>
   </div>
 </nav>
-
-  <h1 class="text-3xl font-bold underline">
-    Hello world!
-  </h1>
 </body>
 </html>
