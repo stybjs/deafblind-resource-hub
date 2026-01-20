@@ -1,56 +1,72 @@
-<!doctype html>
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-<title>My Tailwind CSS Page</title>
   <meta charset="UTF-8">
+  <title>DeafBlind Resource Hub</title>
+  <link rel="stylesheet" href="/src/style.css">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link href="./src/output.css" rel="stylesheet">
-  <link href="./src/style.css" rel="stylesheet">
-  <script>
-    function toggleList() {
-        const myList = document.getElementById("myList");
-        if (myList.style.display === "none") {
-            myList.style.display = "block";
-        } else {
-            myList.style.display = "none";
-        }
-    }
-  </script>
 </head>
 <body>
-  <!-- <div id="title" class="container mx-auto flex justify-center items-center py-4">
-      <a href="" class="text-xl font-bold">DeafBlind Resource Hub</a>
-  </div> -->
 
-  <!-- <div id="accessibility-option" class="fixed top-4 right-4 z-50">
-      <button onclick="toggleList()" class="absolute">Accessibility Options</button>
-      <ul id="myList" style="display: none;">
-          <li>Item 1</li>
-          <li>Item 2</li>
-          <li>Item 3</li>
-      </ul>
-  </div> -->
-
-  <nav class="bg-orange-400 text-black p-4">
-  <div id="navbar">
-    <div class="container mx-auto flex justify-between items-center">
-      <a href="" class="text-xl font-bold">DeafBlind Resource Hub</a>
-      <ul class="flex space-x-4">
-        <!-- <li><a href="#organizations" class="hover:underline focus:outline focus:outline-2 focus:outline-white">Organizations</a></li>
-        <li><a href="#programs" class="hover:underline focus:outline focus:outline-2 focus:outline-white">Programs</a></li>
-        <li><a href="#services" class="hover:underline focus:outline focus:outline-2 focus:outline-white">Services</a></li> -->
-        <li><a href="#organizations">Organizations</a></li>
-        <li><a href="#programs">Programs</a></li>
-        <li><a href="#services">Services</a></li>
-        <li><button onclick="toggleList()" class="absolute">Accessibility Options</button>
-      <ul id="myList" style="display: none;">
-          <li>Item 1</li>
-          <li>Item 2</li>
-          <li>Item 3</li>
-      </ul></li>
-      </ul>
-    </div>
-  </div>
+<!-- TOP NAV -->
+<nav class="top-nav">
+  <a href="#home">Home</a>
+  <a href="#resources">Resources</a>
+  <a href="#team">Team</a>
+  <button id="customizeBtn">Customization</button>
 </nav>
+
+<!-- HOME -->
+<section id="home" class="section header">
+  <h1>DeafBlind Resource Hub</h1>
+</section>
+
+<!-- RESOURCES -->
+<section id="resources" class="section">
+  <h2>Resources</h2>
+  <div class="card-grid">
+    <a href="category.html?type=education" class="card">Education</a>
+    <a href="category.html?type=service" class="card">Service</a>
+    <a href="category.html?type=community" class="card">Community</a>
+    <a href="category.html?type=recreation" class="card">Recreation</a>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section id="team" class="section">
+  <h2>Team</h2>
+  <div class="team-grid">
+    <div class="team-member">Name<br>Contact</div>
+    <div class="team-member">Name<br>Contact</div>
+    <div class="team-member">Name<br>Contact</div>
+    <div class="team-member">Name<br>Contact</div>
+  </div>
+</section>
+
+<!-- CUSTOMIZATION MODAL -->
+<div id="customModal" class="modal">
+  <div class="modal-content">
+    <h3>Customization</h3>
+
+    <label>
+      Text Size:
+      <input type="range" min="14" max="24" value="16" id="textSize">
+    </label>
+
+    <label>
+      Background Color:
+      <input type="color" id="bgColor">
+    </label>
+
+    <label>
+      Text Color:
+      <input type="color" id="textColor">
+    </label>
+
+    <button id="closeModal">Close</button>
+  </div>
+</div>
+
+<script src="./src/script.js"></script>
 </body>
 </html>

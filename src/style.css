@@ -1,6 +1,87 @@
-#title a {
-    position: absolute;
-    color: black;
-    position: relative;
-    left: 20px;
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* NAV */
+.top-nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: #000;
+  padding: 10px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  z-index: 1000;
+}
+
+.top-nav a, .top-nav button {
+  color: white;
+  background: none;
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+/* SECTIONS */
+.section {
+  padding: 100px 30px;
+}
+
+.header {
+  background: #555;
+  color: white;
+  text-align: center;
+}
+
+/* CARDS */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.card {
+  background: black;
+  color: white;
+  padding: 40px;
+  text-align: center;
+  text-decoration: none;
+  border-radius: 10px;
+}
+
+/* TEAM */
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.team-member {
+  background: #eee;
+  padding: 40px;
+  border-radius: 50%;
+  text-align: center;
+}
+
+/* MODAL */
+.modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+}
+
+.modal-content {
+  background: white;
+  padding: 20px;
+  width: 300px;
+  margin: 100px auto;
+  border-radius: 10px;
 }
