@@ -17,6 +17,7 @@ function showTeam(){
   teamSection.classList.remove("hidden");
 }
 
+
 function showCustomization(){
   hideAll();
   customSection.classList.remove("hidden");
