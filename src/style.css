@@ -1,87 +1,190 @@
-html {
-  scroll-behavior: smooth;
+body{
+  margin:0;
+  font-family:Arial, Helvetica, sans-serif;
+  background:#f3f3f3;
+  color:#222;
 }
 
-body {
-  margin: 0;
-  font-family: Arial, sans-serif;
+/* DARK THEME */
+.dark-theme{
+  background:#000;
+  color:#ffd400;
 }
 
-/* NAV */
-.top-nav {
-  position: fixed;
-  top: 0;
-  width: 100%;
-  background: #000;
-  padding: 10px;
-  display: flex;
-  justify-content: center;
-  gap: 20px;
-  z-index: 1000;
+.dark-theme nav a{ color:#ffd400; }
+.dark-theme header,
+.dark-theme footer{ border-color:#ffd400; }
+
+.dark-theme .card,
+.dark-theme .teamCard,
+.dark-theme .customBox,
+.dark-theme .listBox{
+  border-color:#ffd400;
+  background:#000;
+  color:#ffd400;
 }
 
-.top-nav a, .top-nav button {
-  color: white;
-  background: none;
-  border: none;
-  cursor: pointer;
-  text-decoration: none;
-  font-size: 16px;
+.dark-theme .letter{
+  border-color:#ffd400;
+  color:#ffd400;
+  background:#000;
 }
 
-/* SECTIONS */
-.section {
-  padding: 100px 30px;
+.dark-theme .letter.active{
+  background:#ffd400;
+  color:#000;
 }
 
-.header {
-  background: #555;
-  color: white;
-  text-align: center;
+.dark-theme .saveBox{
+  background:#333;
+  border-color:#ffd400;
+}
+
+/* HEADER */
+header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 60px;
+  border-bottom:3px solid #1f2a37;
+}
+
+.logo{
+  font-weight:900;
+  font-size:32px;
+}
+
+nav a{
+  margin-left:40px;
+  text-decoration:none;
+  color:#111;
+  font-weight:600;
+}
+
+/* HERO */
+.hero{
+  text-align:center;
+  padding:30px 0;
+  border-bottom:3px solid #1f2a37;
+}
+
+/* CONTENT */
+.content{ padding:50px 80px; }
+.sectionTitle{ text-align:left; }
+
+/* CENTERED AREAS */
+.grid, .teamGrid{
+  display:flex;
+  justify-content:center;
+  gap:40px;
+  flex-wrap:wrap;
+  margin-top:20px;
 }
 
 /* CARDS */
-.card-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 20px;
-}
-
-.card {
-  background: black;
-  color: white;
-  padding: 40px;
-  text-align: center;
-  text-decoration: none;
-  border-radius: 10px;
+.card{
+  width:260px;
+  height:140px;
+  border:2px solid #1f2a37;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-weight:700;
+  background:white;
+  cursor:pointer;
 }
 
 /* TEAM */
-.team-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 20px;
+.teamCard{
+  width:220px;
+  border:2px solid #1f2a37;
+  background:white;
+  padding:15px;
+  text-align:center;
 }
 
-.team-member {
-  background: #eee;
-  padding: 40px;
-  border-radius: 50%;
-  text-align: center;
+/* BACK BUTTON */
+.backBtn{
+  border:2px solid #1f2a37;
+  background:white;
+  padding:6px 14px;
+  cursor:pointer;
+  margin-bottom:10px;
 }
 
-/* MODAL */
-.modal {
-  display: none;
-  position: fixed;
-  inset: 0;
-  background: rgba(0,0,0,0.6);
+/* ALPHABET */
+.alphabet{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+  margin:10px 0 20px 0;
 }
 
-.modal-content {
-  background: white;
-  padding: 20px;
-  width: 300px;
-  margin: 100px auto;
-  border-radius: 10px;
+.letter{
+  border:2px solid #1f2a37;
+  padding:6px 10px;
+  cursor:pointer;
+  background:white;
+  font-size:14px;
+}
+
+.letter.active{
+  background:#1f2a37;
+  color:white;
+}
+
+/* LIST BOXES */
+.listBoxes{
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+  max-width:650px;
+}
+
+.listBox{
+  height:45px;
+  border:2px solid #1f2a37;
+  background:white;
+  display:flex;
+  align-items:center;
+  padding-left:15px;
+  font-weight:600;
+}
+
+/* CUSTOMIZATION */
+.customText{ margin:5px 0 20px 0; }
+
+.customBox{
+  border:2px solid #1f2a37;
+  padding:15px;
+  width:300px;
+  background:white;
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+  margin-bottom:15px;
+}
+
+.saveBox{
+  border:2px solid #1f2a37;
+  padding:15px;
+  background:#e0e0e0;
+  font-weight:600;
+  max-width:650px;
+}
+
+/* FOOTER */
+footer{
+  border-top:3px solid #1f2a37;
+  text-align:center;
+  padding:20px;
+  margin-top:60px;
+  font-weight:600;
+}
+
+.hidden{ display:none; }
+.logo img{
+  height:50px;   /* adjust to match screenshot */
+  width:auto;
+  display:block;
 }

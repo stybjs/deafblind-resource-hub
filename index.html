@@ -1,72 +1,120 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>DeafBlind Resource Hub</title>
-  <link rel="stylesheet" href="/src/style.css">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8">
+<title>DeafBlind Resource Hub</title>
+<link rel="stylesheet" href="src/style.css">
 </head>
 <body>
 
-<!-- TOP NAV -->
-<nav class="top-nav">
-  <a href="#home">Home</a>
-  <a href="#resources">Resources</a>
-  <a href="#team">Team</a>
-  <button id="customizeBtn">Customization</button>
-</nav>
+<header>
+  <div class="logo">
+  <img src="images/logo.png" alt="DHB Logo">
+</div>
+  <nav>
+    <a href="#" onclick="showHome()">Home</a>
+    <a href="#" onclick="showResources()">Resources</a>
+    <a href="#" onclick="showTeam()">Team</a>
+    <a href="#" onclick="showCustomization()">Customization</a>
+  </nav>
+</header>
 
-<!-- HOME -->
-<section id="home" class="section header">
+<section class="hero">
   <h1>DeafBlind Resource Hub</h1>
 </section>
 
-<!-- RESOURCES -->
-<section id="resources" class="section">
-  <h2>Resources</h2>
-  <div class="card-grid">
-    <!-- <a href="education.html">Education</a> -->
-    <a href="education.html" class="card">Education</a>
-    <a href="service.html" class="card">Service</a>
-    <a href="community.html" class="card">Community</a>
-    <a href="deafblind_creators.html" class="card">DeafBlind Creators</a>
+<!-- HOME -->
+<section id="homeSection" class="content">
+  <div class="grid">
+    <div class="card" onclick="showResources()">Resources</div>
+    <div class="card" onclick="showTeam()">Team</div>
   </div>
+</section>
+
+<!-- RESOURCES -->
+<section id="resourcesSection" class="content hidden">
+  <h2 class="sectionTitle">Resources</h2>
+
+  <div class="grid">
+    <div class="card" onclick="openCategory('Education')">Education</div>
+    <div class="card" onclick="openCategory('Services')">Services</div>
+    <div class="card" onclick="openCategory('Community')">Community</div>
+    <div class="card" onclick="openCategory('Creators')">Creators</div>
+  </div>
+</section>
+
+<!-- CATEGORY -->
+<section id="categorySection" class="content hidden">
+  <button class="backBtn" onclick="showResources()">Back</button>
+  <h2 id="categoryTitle">Education</h2>
+  <p>Filter by letter:</p>
+
+  <div class="alphabet" id="alphabet"></div>
+  <div class="listBoxes" id="listBoxes"></div>
 </section>
 
 <!-- TEAM -->
-<section id="team" class="section">
-  <h2>Team</h2>
-  <div class="team-grid">
-    <div class="team-member">Tianyou Fogarty<br>Contact</div>
-    <div class="team-member">Name<br>Contact</div>
-    <div class="team-member">Name<br>Contact</div>
+<section id="teamSection" class="content hidden">
+  <h2 class="sectionTitle">Our Team</h2>
+  <p class="teamSubtitle">Meet our dedicated team members.</p>
+
+  <div class="teamGrid">
+
+    <div class="teamCard">
+      <img src="images/britney.jpg" alt="Britney Pon">
+      <h3>Britney Pon</h3>
+      <p>bjp8151@rit.edu</p>
+    </div>
+
+    <div class="teamCard">
+      <img src="images/tianyou.jpg" alt="Tianyou Fogarty">
+      <h3>Tianyou Fogarty</h3>
+      <p>bjs1748@g.rit.edu</p>
+    </div>
+
+    <div class="teamCard">
+      <img src="images/rhonda.jpg" alt="Rhonda Voight Campbell">
+      <h3>Rhonda Voight Campbell</h3>
+      <p>rvcdis@g.rit.edu</p>
+    </div>
+
+    <div class="teamCard">
+      <img src="images/jessica.jpg" alt="Jessica Lieberman">
+      <h3>Jessica Lieberman</h3>
+      <p>jclgsl@rit.edu</p>
+    </div>
+
   </div>
 </section>
 
-<!-- CUSTOMIZATION MODAL -->
-<div id="customModal" class="modal">
-  <div class="modal-content">
-    <h3>Customization</h3>
+<!-- CUSTOMIZATION -->
+<section id="customSection" class="content hidden">
+  <h2 class="sectionTitle">Customization</h2>
+  <p class="customText">Customize your viewing experience by adjusting text size and color theme.</p>
 
-    <label>
-      Text Size:
-      <input type="range" min="14" max="24" value="16" id="textSize">
-    </label>
-
-    <label>
-      Background Color:
-      <input type="color" id="bgColor">
-    </label>
-
-    <label>
-      Text Color:
-      <input type="color" id="textColor">
-    </label>
-
-    <button id="closeModal">Close</button>
+  <div class="customBox">
+    <h3>Text Size</h3>
+    <label><input type="radio" name="size" onclick="setTextSize('16px')"> Regular</label>
+    <label><input type="radio" name="size" onclick="setTextSize('18px')"> Medium</label>
+    <label><input type="radio" name="size" onclick="setTextSize('22px')"> Large</label>
+    <label><input type="radio" name="size" onclick="setTextSize('26px')"> Extra Large</label>
   </div>
-</div>
 
-<script src="./src/script.js"></script>
+  <div class="customBox">
+    <h3>Color Theme</h3>
+    <label><input type="radio" name="theme" onclick="setTheme('light')"> White background with black text</label>
+    <label><input type="radio" name="theme" onclick="setTheme('dark')"> Black background with yellow text</label>
+  </div>
+
+  <div class="saveBox">
+    Your settings are automatically saved and will be remembered when you return.
+  </div>
+</section>
+
+<footer>
+© 2025–2026 HCD Capstone
+</footer>
+
+<script src="script.js"></script>
 </body>
 </html>
