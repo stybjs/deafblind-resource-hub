@@ -1,7 +1,3 @@
-/* .hidden {
-  display:none;
-} */
-
 body{
   margin:0;
   font-family:Arial, Helvetica, sans-serif;
@@ -191,4 +187,11 @@ footer{
   height:50px;   /* adjust to match screenshot */
   width:auto;
   display:block;
+}
+
+@media screen and (max-width: 768px) {
+  header{
+    padding:15px;
+  }
+  .content{ padding:20px; }
 }
