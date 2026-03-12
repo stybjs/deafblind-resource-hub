@@ -1,3 +1,35 @@
+const homeSection = document.getElementById("homeSection");
+const resourcesSection = document.getElementById("resourcesSection");
+const teamSection = document.getElementById("teamSection");
+const customSection = document.getElementById("customSection");
+const categorySection = document.getElementById("categorySection");
+const categoryTitle = document.getElementById("categoryTitle");
+
+let activeCategory = "Education";
+
+const resourcesByCategory = {
+  Education: [
+    { name: "Perkins School for the Blind", url: "https://www.perkins.org" },
+    { name: "Maryland School for the Blind", url: "https://www.marylandschoolfortheblind.org" },
+    { name: "Accessible Learning Tools", url: "https://example.com/accessible-learning-tools" }
+  ],
+  Services: [
+    { name: "Intervener Services", url: "https://example.com/intervener-services" },
+    { name: "Orientation and Mobility Training", url: "https://example.com/orientation-mobility" },
+    { name: "Communication Support Services", url: "https://example.com/communication-support" }
+  ],
+  Community: [
+    { name: "Community DeafBlind Alliance", url: "https://example.com/deafblind-alliance" },
+    { name: "Local Peer Support Group", url: "https://example.com/peer-support" },
+    { name: "Family Community Events", url: "https://example.com/family-events" }
+  ],
+  Creators: [
+    { name: "Accessible Media Creators", url: "https://example.com/accessible-creators" },
+    { name: "Recreation Without Limits", url: "https://example.com/recreation-without-limits" },
+    { name: "DeafBlind Storytelling Collective", url: "https://example.com/storytelling-collective" }
+  ]
+};
+
 function hideAll(){
   document.querySelectorAll(".content").forEach(sec => sec.classList.add("hidden"));
 }
@@ -17,7 +49,6 @@ function showTeam(){
   teamSection.classList.remove("hidden");
 }
 
-
 function showCustomization(){
   hideAll();
   customSection.classList.remove("hidden");
@@ -27,6 +58,7 @@ function openCategory(name){
   hideAll();
   categorySection.classList.remove("hidden");
   categoryTitle.textContent = name;
+  activeCategory = name;
   generateAlphabet();
   generateBoxes("All");
 }
@@ -59,27 +91,22 @@ function generateBoxes(letter){
   const container = document.getElementById("listBoxes");
   container.innerHTML = "";
 
-  const items = [
-    "Accessible Learning Tools",
-    "Braille Resources",
-    "Communication Strategies",
-    "Disability Rights Education",
-    "Educational Technology",
-    "Financial Aid Information",
-    "Guide to Independent Living",
-    "Health and Wellness",
-    "Inclusive Classroom Practices",
-    "Job Training Programs"
-  ];
+  let items;
+
+  if (resourcesByCategory[activeCategory]) {
+    items = resourcesByCategory[activeCategory];
+  } else {
+    items = [];
+  }
 
   const filtered = letter === "All"
     ? items
-    : items.filter(item => item.startsWith(letter));
+    : items.filter(item => item.name.startsWith(letter));
 
-  filtered.forEach(text=>{
+    filtered.forEach(item => {
     const box = document.createElement("div");
     box.className = "listBox";
-    box.textContent = text;
+    box.innerHTML = `<a href="${item.url}" target="_blank">${item.name}</a>`;
     container.appendChild(box);
   });
 }
