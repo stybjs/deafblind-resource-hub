@@ -5,6 +5,8 @@ body{
   color:#222;
 }
 
+
+
 /* DARK THEME */
 .dark-theme{
   background:#000;
@@ -21,6 +23,11 @@ body{
 .dark-theme .listBox{
   border-color:#ffd400;
   background:#000;
+  color:#ffd400;
+}
+
+.dark-theme .listBox a,
+.dark-theme .teamCard a{
   color:#ffd400;
 }
 
@@ -103,6 +110,15 @@ nav a{
   text-align:center;
 }
 
+.teamCard a{
+  text-decoration:none;
+  color:inherit;
+}
+
+.teamCard a:hover{
+  text-decoration:underline;
+}
+
 .teamProfile img {
   width:100%;
   height:auto;
@@ -158,6 +174,16 @@ nav a{
   align-items:center;
   padding-left:15px;
   font-weight:600;
+}
+
+.listBox a{
+  text-decoration:none;
+  color:inherit;
+  width:100%;
+}
+
+.listBox a:hover{
+  text-decoration:underline;
 }
 
 /* CUSTOMIZATION */
