@@ -11,22 +11,42 @@ const resourcesByCategory = {
   Education: [
     { name: "Perkins School for the Blind", url: "https://www.perkins.org" },
     { name: "Maryland School for the Blind", url: "https://www.marylandschoolfortheblind.org" },
-    { name: "Accessible Learning Tools", url: "https://example.com/accessible-learning-tools" }
+    { name: "Hawai School for the Deaf and the Blind", url: "https://www.hsdb.k12.hi.us/" },
+    { name: "DeafPlus for DeafBlind Studenst at RIT", url: "https://www.rit.edu/deafplus/" },
+    { name: "Western Pennsylvania School for Blind Children", url: "https://www.wpsbc.org/" },
+    { name: "Virginia School for the Deaf and the Blind", url: "https://www.vsdb.k12.va.us/" },
+    { name: "Florida School for the Deaf and the Blind (FSDB)", url: "https://www.fsdbk12.org/" },
+    {name: "St. Francis de Sales School for the Deaf", url: "https://sfdesales.org/"},
+    {name : "Alabama Institute for Deaf and Blind	", url: "https://aIDB.org/"},
+    { name: "Arkansas School for the Deaf and Blind	", url: "https://asbvi.ade.arkansas.gov/" },
   ],
   Services: [
-    { name: "Intervener Services", url: "https://example.com/intervener-services" },
-    { name: "Orientation and Mobility Training", url: "https://example.com/orientation-mobility" },
-    { name: "Communication Support Services", url: "https://example.com/communication-support" }
+    { name: "Vispero", url: "https://www.vispero.com/" },
+    { name: "Deaf Shalom Zone", url: "https://www.deafshalomzone.org/" },
+    { name: "National Center on DeafBlindness	", url: "https://nationaldb.org/" },
+    { name: "Helen Keller National Center for DeafBlind Youths and Adults", url: "https://www.helenkeller.org/hknc" },
+    { name: "DeafBlind Service Center", url: "https://www.deafblindservicecenter.org/" },
+    { name: "California DeafBlind Services	", url: "https://cadeafblind.org/" },
+    { name: "Apoyo a Padres de Ninos con Impedimentos", url: "https://apnipr.org/sordo-ceguera/" },
+    { name: "Columbia Lighthouse For the Blind	", url: "https://www.clb.org/" },
+    { name: "The Protactile Language Interpreting National Education Program", url: "https://www.protactile.org/" },
+    { name: "iCanConnect", url: "https://www.icanconnect.org/" },
+    { name: "American Association of the DeafBlind", url: "https://www.aadb.org/" },
+    { name: "FAVI Deaf-Blind Collaborative", url: "https://deafblind.ufl.edu/" },
   ],
   Community: [
-    { name: "Community DeafBlind Alliance", url: "https://example.com/deafblind-alliance" },
-    { name: "Local Peer Support Group", url: "https://example.com/peer-support" },
-    { name: "Family Community Events", url: "https://example.com/family-events" }
+    { name: "Metro Washington Association of the DeafBlind", url: "https://www.mwadb.org/" },
+    { name: "Northern California Association of DeafBlind (NCADB)", url: "https://ncadb.org/" },
+    { name: "Southern California Association of DeafBlind (SCADB)", url: "https://www.facebook.com/groups/62571279971/about"}
   ],
   Creators: [
-    { name: "Accessible Media Creators", url: "https://example.com/accessible-creators" },
-    { name: "Recreation Without Limits", url: "https://example.com/recreation-without-limits" },
-    { name: "DeafBlind Storytelling Collective", url: "https://example.com/storytelling-collective" }
+    { name: "Riss Leitzke", url: "https://www.instagram.com/riss.leitzke/?hl=en" },
+    { name: "Haben Girma", url: "https://www.instagram.com/habengirma/" },
+    { name: "Ronnie McKenzie", url: "https://www.instagram.com/kingron4l/" },
+    { name: "Molly Watt Talks", url: "https://www.instagram.com/mollywatttalks/" },
+    { name: "Kelvin Crosby", url: "https://www.instagram.com/deafblindpotter/" },
+    { name: "Ethan Ettienne", url: "https://www.instagram.com/deafblind_usa_thrower/" },
+    { name: "Loni Friedmann", url: "https://www.instagram.com/thatdeafblindartist" },
   ]
 };
 
