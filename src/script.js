@@ -34,10 +34,18 @@ const resourcesByCategory = {
     { name: "American Association of the DeafBlind", url: "https://www.aadb.org/" },
     { name: "FAVI Deaf-Blind Collaborative", url: "https://deafblind.ufl.edu/" },
   ],
-  Community: [
-    { name: "Metro Washington Association of the DeafBlind", url: "https://www.mwadb.org/" },
-    { name: "Northern California Association of DeafBlind (NCADB)", url: "https://ncadb.org/" },
-    { name: "Southern California Association of DeafBlind (SCADB)", url: "https://www.facebook.com/groups/62571279971/about"}
+  International: [
+    { name: "DeafBlind International", url: "https://www.deafblindinternational.org/" },
+    { name: "Sense (Great Britain)", url: "https://www.sense.org.uk/" },
+    { name: "Canadian Deafblind Association", url: "https://cdba.ca/" },
+    { name: "The World Federation of the Deafblind (HQ in Belgium - EU)", url: "https://wfdb.eu/" },
+    { name: "Deafblind UK", url: "https://deafblind.org.uk/" },
+    { name: "AGTB - Working Group of Institutions and Services for Deaf-Blind People", url: "https://www.agtb.de/" },
+    { name: "Deutsches Taubblindenwerk", url: "https://www.taubblindenwerk.de/" },
+    { name: "Spanish Federation of Deafblindness (FESOCE)", url: "https://fesoce.org/" },
+    { name: "deafPlus", url: "https://deafplus.org/" },
+    { name: "Sense India", url: "https://www.senseintindia.org/" },
+    { name: "Lampang Education for the Blind School", url: "https://www.facebook.com/schoolfortheblind.lampang/" }
   ],
   Creators: [
     { name: "Riss Leitzke", url: "https://www.instagram.com/riss.leitzke/?hl=en" },
