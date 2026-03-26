@@ -76,7 +76,7 @@ nav a{
 }
 
 /* CONTENT */
-.content{ padding:50px 80px; }
+.content{ padding:50px 80px;}
 .sectionTitle{ text-align:left; }
 
 /* CENTERED AREAS */
@@ -86,6 +86,12 @@ nav a{
   gap:40px;
   flex-wrap:wrap;
   margin-top:20px;
+}
+
+.grid {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 
 /* CARDS */
