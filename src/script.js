@@ -4,6 +4,7 @@ const teamSection = document.getElementById("teamSection");
 const customSection = document.getElementById("customSection");
 const categorySection = document.getElementById("categorySection");
 const categoryTitle = document.getElementById("categoryTitle");
+const logoImage = document.querySelector(".logo img");
 
 let activeCategory = "Education";
 
@@ -153,6 +154,7 @@ function setTheme(theme){
     document.body.classList.remove("dark-theme");
   }
   localStorage.setItem("theme", theme);
+  updateLogo();
 }
 
 /* LOAD SETTINGS */
@@ -162,5 +164,29 @@ window.onload = ()=>{
 
   if(size) document.body.style.fontSize = size;
   if(theme === "dark") document.body.classList.add("dark-theme");
+  updateLogo();
 };
+
+// Change the logo based on customization "white" background or "black" background
+function updateLogo(){
+  if(!logoImage) return;
+  const theme = localStorage.getItem("theme");
+
+  if(theme === "dark"){
+    logoImage.src = "src/img/dark_logo.jpeg";
+  } else {
+    logoImage.src = "src/img/light_logo.jpeg";
+  }
+}
+
+// Listen for theme changes to update the logo
+window.addEventListener("storage", (e) => {
+  if(e.key === "theme"){
+    updateLogo();
+  }
+});
+
+// Initial logo update on page load
+updateLogo();
+
 
