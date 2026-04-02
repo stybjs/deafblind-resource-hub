@@ -175,7 +175,7 @@ function updateLogo(){
   if(theme === "dark"){
     logoImage.src = "src/img/dark_logo.jpeg";
   } else {
-    logoImage.src = "src/img/light_logo.jpeg";
+    logoImage.src = "src/img/logo.png";
   }
 }
 
