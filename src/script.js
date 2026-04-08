@@ -5,6 +5,8 @@ const customSection = document.getElementById("customSection");
 const categorySection = document.getElementById("categorySection");
 const categoryTitle = document.getElementById("categoryTitle");
 const logoImage = document.querySelector(".logo img");
+const mainNav = document.getElementById("mainNav");
+const menuToggle = document.getElementById("menuToggle");
 
 let activeCategory = "Education";
 
@@ -81,6 +83,21 @@ function showTeam(){
 function showCustomization(){
   hideAll();
   customSection.classList.remove("hidden");
+}
+
+function toggleMenu(){
+  if(!mainNav || !menuToggle) return;
+
+  mainNav.classList.toggle("open");
+  const expanded = mainNav.classList.contains("open");
+  menuToggle.setAttribute("aria-expanded", expanded ? "true" : "false");
+}
+
+function closeMenu(){
+  if(!mainNav || !menuToggle) return;
+
+  mainNav.classList.remove("open");
+  menuToggle.setAttribute("aria-expanded", "false");
 }
 
 function openCategory(name){
@@ -183,6 +200,12 @@ function updateLogo(){
 window.addEventListener("storage", (e) => {
   if(e.key === "theme"){
     updateLogo();
+  }
+});
+
+window.addEventListener("resize", () => {
+  if(window.innerWidth > 767){
+    closeMenu();
   }
 });
 
