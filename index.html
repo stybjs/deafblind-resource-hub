@@ -11,11 +11,12 @@
   <div class="logo">
     <img src="src/img/logo.png" alt="A logo with the letters D, H, and B in a stylized font, with the words 'DeafBlind Resource Hub' underneath.">
   </div>
-  <nav>
-    <a href="#" onclick="showHome()">Home</a>
-    <a href="#" onclick="showResources()">Resources</a>
-    <a href="#" onclick="showTeam()">Team</a>
-    <a href="#" onclick="showCustomization()">Customization</a>
+  <button id="menuToggle" class="menuToggle" type="button" aria-label="Toggle menu" aria-expanded="false" onclick="toggleMenu()">Menu</button>
+  <nav id="mainNav">
+    <a href="#" onclick="showHome(); closeMenu();">Home</a>
+    <a href="#" onclick="showResources(); closeMenu();">Resources</a>
+    <a href="#" onclick="showTeam(); closeMenu();">Team</a>
+    <a href="#" onclick="showCustomization(); closeMenu();">Customization</a>
   </nav>
 </header>
 
