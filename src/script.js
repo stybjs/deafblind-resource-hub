@@ -7,6 +7,7 @@ const categoryTitle = document.getElementById("categoryTitle");
 const logoImage = document.querySelector(".logo img");
 const mainNav = document.getElementById("mainNav");
 const menuToggle = document.getElementById("menuToggle");
+const DEFAULT_FONT_SIZE = "22px";
 
 let activeCategory = "Education";
 
@@ -179,7 +180,11 @@ window.onload = ()=>{
   const size = localStorage.getItem("fontSize");
   const theme = localStorage.getItem("theme");
 
-  if(size) document.body.style.fontSize = size;
+  if(size){
+    document.body.style.fontSize = size;
+  } else {
+    document.body.style.fontSize = DEFAULT_FONT_SIZE;
+  }
   if(theme === "dark") document.body.classList.add("dark-theme");
   updateLogo();
 };
