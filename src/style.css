@@ -2,6 +2,7 @@ body{
   margin:0;
   font-family:Arial, Helvetica, sans-serif;
   font-size:22px;
+  -webkit-text-size-adjust:100%;
   background:#f3f3f3;
   color:#222;
 }
@@ -261,6 +262,10 @@ footer{
     padding:15px;
   }
 
+  .logo img{
+    height:42px;
+  }
+
   .menuToggle{
     display:block;
   }
@@ -269,12 +274,13 @@ footer{
     display:none;
     position:absolute;
     top:100%;
+    left:15px;
     right:15px;
     flex-direction:column;
     align-items:flex-start;
     background:white;
     border:2px solid #1f2a37;
-    min-width:220px;
+    min-width:0;
     z-index:10;
   }
 
@@ -306,11 +312,34 @@ footer{
     padding:20px;
   }
 
+  .hero{
+    padding:22px 15px;
+  }
+
+  .hero h1{
+    font-size:1.35em;
+    margin:0;
+    line-height:1.25;
+  }
+
+  .grid,
+  .teamGrid{
+    gap:20px;
+  }
+
   .card,
   .teamCard,
   .customBox{
     width:100%;
     max-width:340px;
+  }
+
+  .card{
+    min-height:120px;
+    height:auto;
+    padding:12px;
+    box-sizing:border-box;
+    text-align:center;
   }
 
   .listBoxes{
