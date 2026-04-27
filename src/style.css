@@ -164,6 +164,7 @@ nav{
   padding:6px 14px;
   cursor:pointer;
   margin-bottom:10px;
+  font:inherit;
 }
 
 /* ALPHABET */
@@ -179,7 +180,7 @@ nav{
   padding:6px 10px;
   cursor:pointer;
   background:white;
-  font-size:14px;
+  font-size:inherit;
 }
 
 .letter.active{
